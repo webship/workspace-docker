@@ -1,0 +1,15 @@
+[
+  "Build",
+  "DOCKER",
+  "Docker Compose",
+  "Down",
+  "Down and remove volumes (data is lost)",
+  "Logs (follow)",
+  "One nginx service on port 8080, to edit.",
+  "Pull images",
+  "Restart",
+  "Shell in the first service",
+  "Status (ps)",
+  "Up (docker compose up -d)",
+  "Write a compose.yaml skeleton here"
+]
