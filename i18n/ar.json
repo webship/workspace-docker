@@ -1,0 +1,15 @@
+{
+  "Build": "بناء",
+  "DOCKER": "DOCKER",
+  "Docker Compose": "Docker Compose",
+  "Down": "إيقاف (down)",
+  "Down and remove volumes (data is lost)": "إيقاف وإزالة وحدات التخزين (تضيع البيانات)",
+  "Logs (follow)": "السجلات (متابعة)",
+  "One nginx service on port 8080, to edit.": "خدمة nginx واحدة على المنفذ 8080، للتعديل.",
+  "Pull images": "سحب الصور",
+  "Restart": "إعادة التشغيل",
+  "Shell in the first service": "صدفة في الخدمة الأولى",
+  "Status (ps)": "الحالة (ps)",
+  "Up (docker compose up -d)": "تشغيل (docker compose up -d)",
+  "Write a compose.yaml skeleton here": "كتابة هيكل compose.yaml هنا"
+}
