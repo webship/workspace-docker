@@ -1,5 +1,9 @@
 # @webship.co/workspace-docker
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-docker) · [GitHub](https://github.com/webship/workspace-docker) · [Issues](https://github.com/webship/workspace-docker/issues) · [Releases](https://github.com/webship/workspace-docker/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/docker) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Docker Compose for the [Webship Workspace](https://github.com/webship/workspace) dashboard: the **DOCKER**
 menu on every project folder that carries a compose file (compose.yaml, docker-compose.yml and their variants), with the runtime's verbs as terminal sessions in
 the project, the up/down caption and the site link, and "Write a compose.yaml skeleton here" when a new folder is made.
@@ -7,14 +11,16 @@ A runtime of [`@webship.co/workspace-container`](https://github.com/webship/work
 
 A project is a Docker Compose project when it carries `compose.yaml`, `compose.yml`, `docker-compose.yml` or `docker-compose.yaml`. The name is the file's `name:` or the folder; the site link is the first published port of the first service that has one. The dashboard container runs docker against the host's socket (Docker-outside-of-Docker), so the verbs act on the same daemon the host uses.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-docker
+bash core/scripts/plugins.sh --require @webship.co/workspace-docker
 bash core/scripts/plugins.sh --activate docker --with-needs
 bash core/scripts/plugins.sh --install docker
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require docker --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 ## The items it carries
 
